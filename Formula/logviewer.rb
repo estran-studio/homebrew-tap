@@ -5,20 +5,20 @@
 class Logviewer < Formula
   desc ""
   homepage ""
-  version "0.1.21"
+  version "0.1.22"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/estran-studio/logviewer/releases/download/v0.1.21/logviewer_Darwin_x86_64.tar.gz"
-      sha256 "1bc3b3f854bad57aedb35b403e3c1aaef9be515452197f8aa941fab51ac4516a"
+      url "https://github.com/estran-studio/logviewer/releases/download/v0.1.22/logviewer_Darwin_x86_64.tar.gz"
+      sha256 "c1ea7a536cdf0c02a7736d468d3756e9b1ae75828b9d8c0d2c2f2fcf39d4f52d"
 
       define_method(:install) do
         bin.install "logviewer"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/estran-studio/logviewer/releases/download/v0.1.21/logviewer_Darwin_arm64.tar.gz"
-      sha256 "3ad67229d70413e33ed9a83996d0a5cc18c3e63e52f486ee663e0009d608866a"
+      url "https://github.com/estran-studio/logviewer/releases/download/v0.1.22/logviewer_Darwin_arm64.tar.gz"
+      sha256 "ac837bdf16f967ac50348fabc5b79f97273e44b91aee470008d5dc4a7ded749a"
 
       define_method(:install) do
         bin.install "logviewer"
@@ -28,15 +28,15 @@ class Logviewer < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/estran-studio/logviewer/releases/download/v0.1.21/logviewer_Linux_x86_64.tar.gz"
-      sha256 "e9f6b5bbd4ba9d2d31a19d53fef78f911c27555ef838d081ea7d0f373fff337e"
+      url "https://github.com/estran-studio/logviewer/releases/download/v0.1.22/logviewer_Linux_x86_64.tar.gz"
+      sha256 "ca8ea5b52c63b0cb8306f2b81ff4b308c77f009bf48ffd83043e852900616068"
       define_method(:install) do
         bin.install "logviewer"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/estran-studio/logviewer/releases/download/v0.1.21/logviewer_Linux_arm64.tar.gz"
-      sha256 "877c98ac7485b818cbc03dffe804f530ce11eba7bcf3b0239c54d8e73d43a493"
+      url "https://github.com/estran-studio/logviewer/releases/download/v0.1.22/logviewer_Linux_arm64.tar.gz"
+      sha256 "a52e5073827f4b74d9ed919a82d096a022a0158c416e63caf99b3bf8c1631e1d"
       define_method(:install) do
         bin.install "logviewer"
       end
